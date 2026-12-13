@@ -25,7 +25,7 @@ export default function UseReducerChallenge() {
 
   function handleAdd() {
     const text = inputRef.current.value.trim();
-    if (!text())
+    if (!text)
       return;
 
     dispatch({

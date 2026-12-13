@@ -12,7 +12,6 @@ export default function UseRefChallenge() {
   return (
     <main>
       <h1>useRef Challenge</h1>
-      {/* Input and button... */}
       <button onClick={() => inputRef.current.focus()}>Focus</button>
       <input ref={inputRef} type="text" placeholder="Type something..." />
     </main>
