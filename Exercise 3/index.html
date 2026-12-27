@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Exercise 3 by Aaryan Varshney</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>Exercise 3 by Aaryan Varshney</h1>
+    <p class="subtitle">Date submitted: 12/26/2026</p>
+  </header>
+
+  <main>
+    <section class="facts-section">
+      <h2>Fun facts about me:</h2>
+      <div class="facts-grid">
+        <div class="fact-item fact-fname">
+          <div class="fact-label">First Name</div>
+          <div class="fact-value">John</div>
+        </div>
+        <div class="fact-item fact-lname">
+          <div class="fact-label">Last Name</div>
+          <div class="fact-value">Doe</div>
+        </div>
+        <div class="fact-item fact-movie">
+          <div class="fact-label">Favorite Movie</div>
+          <div class="fact-value">
+            <img src="assets/movie-poster.jpg" alt="Favorite Movie Poster" />
+          </div>
+        </div>
+        <div class="fact-item fact-song">
+          <div class="fact-label">Favorite Song</div>
+          <div class="fact-value">
+            <p class="media-caption">Click play button to play music:</p>
+            <audio controls>
+              <source src="assets/favorite-song.mp3" type="audio/mpeg" />
+              Your browser does not support the audio element.
+            </audio>
+          </div>
+        </div>
+        <div class="fact-item fact-video">
+          <div class="fact-label">Favorite Video</div>
+          <div class="fact-value">
+            <video controls width="240">
+              <source src="assets/favorite-video.mp4" type="video/mp4" />
+              Your browser does not support the video tag.
+            </video>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="section-divider" />
+
+    <section class="form-section">
+      <h2>Enter your details below:</h2>
+      <form class="details-form" action="#" method="post">
+        <div class="form-group">
+          <label for="full-name">Full Name</label>
+          <input type="text" id="full-name" name="full-name" placeholder="John Doe" />
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="jdoe@fakemail.com" />
+        </div>
+
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password" placeholder="•••••" />
+        </div>
+
+        <div class="form-group">
+          <p class="group-label">Available Meeting Days:</p>
+          <div class="checkbox-group">
+            <label><input type="checkbox" name="days" value="mon" /> Monday</label>
+            <label><input type="checkbox" name="days" value="tue" /> Tuesday</label>
+            <label><input type="checkbox" name="days" value="wed" /> Wednesday</label>
+            <label><input type="checkbox" name="days" value="thu" /> Thursday</label>
+            <label><input type="checkbox" name="days" value="fri" /> Friday</label>
+            <label><input type="checkbox" name="days" value="sat" /> Saturday</label>

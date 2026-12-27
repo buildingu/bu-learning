@@ -1,0 +1,281 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Trebuchet MS", Arial, sans-serif;
+  color: #ffffff;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+img,
+video {
+  max-width: 100%;
+  height: auto;
+}
+
+.site-header {
+  text-align: center;
+  padding: 16px 12px;
+}
+
+.site-header h1 {
+  font-size: 1.5rem;
+  margin-bottom: 4px;
+}
+
+.subtitle {
+  font-size: 0.85rem;
+}
+
+.section-divider {
+  border: none;
+  border-top: 2px solid #ffffff;
+  margin: 0;
+}
+
+.facts-section h2,
+.form-section h2 {
+  text-align: center;
+  margin-bottom: 12px;
+  font-size: 1.15rem;
+}
+
+.facts-grid {
+  display: grid;
+  gap: 8px;
+  background-color: #6b6b6b;
+  padding: 8px;
+}
+
+.fact-label {
+  font-weight: bold;
+  text-align: center;
+  padding: 8px;
+  font-size: 0.9rem;
+}
+
+.fact-value {
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.media-caption {
+  font-size: 0.8rem;
+  margin-bottom: 8px;
+}
+
+.form-section {
+  padding: 20px 12px 32px;
+}
+
+.details-form {
+  background-color: #c8c8c8;
+  color: #111111;
+  border: 6px solid #7f7f7f;
+  padding: 16px;
+  margin: 0 auto;
+}
+
+.form-group {
+  margin-bottom: 14px;
+  text-align: center;
+}
+
+.form-group > label,
+.group-label {
+  display: block;
+  font-style: italic;
+  font-weight: bold;
+  font-size: 0.9rem;
+  margin-bottom: 6px;
+}
+
+.details-form input:not([type="checkbox"]):not([type="radio"]),
+.details-form select,
+.details-form textarea {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #888888;
+  border-radius: 3px;
+  font-size: 0.9rem;
+  text-align: center;
+  background-color: #ffffff;
+}
+
+.details-form input[type="email"]:focus,
+.details-form input[type="text"]:focus,
+.details-form input[type="password"]:focus,
+.details-form textarea:focus {
+  outline: 2px solid #2b6cb0;
+}
+
+.checkbox-group,
+.radio-group {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px 12px;
+  font-size: 0.85rem;
+  font-weight: bold;
+}
+
+.checkbox-group label,
+.radio-group label {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.button-group {
+  display: flex;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.btn {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 4px;
+  color: #ffffff;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn-submit {
+  background-color: #4caf50;
+}
+
+.btn-reset {
+  background-color: #c93b3b;
+}
+
+.button-group .btn:nth-child(odd):hover {
+  background-color: #439a47;
+}
+
+.button-group .btn:nth-child(even):hover {
+  background-color: #b03030;
+}
+
+.site-footer {
+  text-align: center;
+  padding: 14px;
+  font-weight: bold;
+}
+
+@media screen and (min-width: 768px) {
+  body {
+    background: #0d1117 url("assets/desktop-bg.jpg") center / cover fixed no-repeat;
+  }
+
+  .facts-section {
+    padding: 16px 32px 28px;
+  }
+
+  .facts-grid {
+    grid-template-columns: 0.8fr 0.8fr 1.2fr 2fr 2fr;
+    max-width: 1300px;
+    margin: 0 auto;
+  }
+
+  .fact-item {
+    display: flex;
+    flex-direction: column;
+    background-color: #2f4550;
+  }
+
+  .fact-label {
+    border-bottom: 4px solid #6b6b6b;
+  }
+
+  .fact-value {
+    flex: 1;
+  }
+
+  .details-form {
+    max-width: 380px;
+  }
+
+  .button-group {
+    justify-content: center;
+  }
+
+  .site-footer {
+    background-color: #8b008b;
+  }
+
+  .version-text::after {
+    content: "Desktop Version®";
+  }
+}
+
+@media screen and (max-width: 767px) {
+  body {
+    background: linear-gradient(180deg, #3b6fd8 0%, #f47a32 50%, #3b6fd8 100%);
+    background-image: url("assets/mobile-bg.jpg");
+    background-size: cover;
+    background-position: center;
+  }
+
+  .site-header {
+    border-bottom: 2px solid #ffffff;
+  }
+
+  .facts-section {
+    padding: 16px 24px 24px;
+  }
+
+  .facts-grid {
+    grid-template-columns: 1fr 1fr;
+    max-width: 340px;
+    margin: 0 auto;
+  }
+
+  .fact-movie,
+  .fact-song,
+  .fact-video {
+    grid-column: 1 / -1;
+  }
+
+  .fact-label {
+    background-color: #b03a08;
+    margin-bottom: 6px;
+  }
+
+  .fact-value {
+    background-color: #6d3b42;
+  }
+
+  .details-form {
+    max-width: 340px;
+  }
+
+  .button-group {
+    flex-direction: column;
+  }
+
+  .btn {
+    width: 100%;
+  }
+
+  .site-footer {
+    background-color: #16406b;
+  }
+
+  .version-text::after {
+    content: "Mobile Version®";
+  }
+}
